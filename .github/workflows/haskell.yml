@@ -17,13 +17,13 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        ghc: ["9.4.8", "9.6.6", "9.8.4", "9.10.1"]
+        ghc: ["9.12.4", "9.10.3", "9.8.4", "9.6.7", "9.4.8"]
         os:
           - ubuntu-latest
         include:
-          - ghc: "9.10.1"
+          - ghc: "9.12.4"
             os: macOS-latest
-          - ghc: "9.10.1"
+          - ghc: "9.12.4"
             os: windows-latest
 
     env:
